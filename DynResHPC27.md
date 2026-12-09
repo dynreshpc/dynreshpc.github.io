@@ -1,78 +1,109 @@
 ---
-title: 6th Workshop on Dynamic Resources in HPC (DynResHPC27)
-description: Half-day DynResHPC workshop at ISC 2027 on 11 June 2027 in Hamburg. Call for full papers.
+title: "DynResHPC27 — 6th Workshop on Dynamic Resources in HPC"
+description: "Half-day DynResHPC workshop at ISC 2027 on 11 June 2027 in Hamburg. Full papers only, due 1 March 2027 (AoE), proceedings in FGCS."
+permalink: /workshop/2027/
+redirect_from:
+  - /DynResHPC27/
+  - /DynResHPC27
 aside: true
 aside_include: sidebar-workshop-deadline.html
-paper_deadline: "1 March 2027 (AoE)"
-paper_deadline_iso: "2027-03-02T12:00:00.000Z"
+image: /assets/logos/ISC27_Logo_Motto_Date_RGB_Outline.png
+workshop_date: "11 June 2027"
+workshop_date_iso: "2027-06-11"
+abstract_deadline: "22 February 2027"
+paper_deadline: "1 March 2027"
+paper_deadline_iso: "2027-03-02T11:59:59.000Z"
+notification_date: "2 April 2027"
+camera_ready_date: "23 April 2027"
 submit_url: "https://ssl.linklings.net/conferences/isc_hpc/"
+calendar_url: "/assets/calendar/dynreshpc27.ics"
+contact_email: "sergio.iserte@bsc.es"
 ---
 
 ## About
 
-The 6th Workshop on Dynamic Resources in HPC (DynResHPC) is a **half-day** workshop at [ISC 2027](https://isc-hpc.com/) on **11 June 2027** in Hamburg, Germany.
+The 6th Workshop on Dynamic Resources in HPC (DynResHPC) is a **half-day** workshop at [ISC 2027](https://isc-hpc.com/) on **{{ page.workshop_date }}** in Hamburg, Germany.
 
 HPC systems still assign a fixed set of computing resources—nodes, cores, or accelerators—for a job’s whole execution. That static model prevents applications from adapting when resources become available at runtime and keeps platforms from working more efficiently.
 
 A holistic approach across the HPC software stack is required, spanning applications, monitoring, and schedulers. Research on systems, middleware, and applications that can dynamically adjust resource usage aims to coordinate computation, communication, and I/O so platforms are better utilized and application makespan is reduced. This workshop brings those layers together. It is organized in connection with the [DynResHPC consortium](/).
 
-## Topics of interest
-
-This workshop covers the following topics (but is not limited to):
-
-- System architecture considerations in designing architectures that use dynamic resources
-- Emerging software designs to achieve dynamic resource management in HPC
-- High-level parallel programming models and programmability techniques to improve the dynamic resource utilization of applications
-- Run-time techniques to provide dynamic resource execution models for computation, communication, and I/O
-- Resource management frameworks and interfaces supporting dynamic resource management
-- Computing and I/O scheduling algorithms providing and/or exploiting static or dynamic resources
-- Use of AI and ML techniques to steer dynamic resources in systems and applications
-- Ad hoc storage systems and I/O scheduling techniques that support dynamic resource provisioning in I/O
-- Support for dynamic resource execution of applications in performance, debugging, and correctness tools
-- Experiences and use cases applying dynamic resource management to HPC applications
-- Experience adopting dynamic resource frameworks
-- Performance monitoring and modeling in dynamic environments
-
 ## Important dates
 
 All deadlines are **Anywhere on Earth (AoE)**.
 
-- Abstract submission deadline: **22 February 2027**
-- Full-paper submission deadline: **1 March 2027** (firm)
-- Author notification: **2 April 2027**
-- Camera-ready papers: **23 April 2027**
+| Milestone | Date |
+| --- | --- |
+| Abstract submission | {{ page.abstract_deadline }} |
+| Full-paper submission | {{ page.paper_deadline }} |
+| Author notification | {{ page.notification_date }} |
+| Camera-ready papers | {{ page.camera_ready_date }} |
+| Workshop | {{ page.workshop_date }} |
+{: .dates-table }
 
-## Submission and Publication
+## Topics of interest
 
-This workshop accepts **full papers only**. Papers must use the two-column LaTeX format with the FGCS templates provided for ISC workshops. All source files must be submitted.
+This workshop covers the following topics (but is not limited to):
 
-**Paper length** (excluding references):
+- System architecture considerations in designing architectures that use <u>dynamic resources</u>
+- Resource management frameworks and interfaces supporting <u>dynamic resource management</u>
+- Computing and I/O scheduling algorithms providing and/or exploiting static or <u>dynamic resources</u>
+- Performance monitoring and modeling in <u>dynamic environments</u>
+- High-level parallel programming models and programmability techniques to improve the <u>dynamic resource utilization</u> of applications
+- Run-time techniques to provide <u>dynamic resource execution</u> models for computation, communication, and I/O
+- Emerging software designs to achieve <u>dynamic resource management</u> in HPC
+- Support for <u>dynamic resource execution</u> of applications in performance, debugging, and correctness tools
+- Ad hoc storage systems and I/O scheduling techniques that support <u>dynamic resource provisioning</u> in I/O
+- Use of AI and ML techniques to steer <u>dynamic resources</u> in systems and applications
+- Experiences and use cases applying <u>dynamic resource management</u> to HPC applications, including the adoption of <u>dynamic resource frameworks</u>
 
-- Full papers: **7–10 pages**; up to +2 extra pages after review to address reviewer comments
-- Each submission is assigned multiple reviewers, with the goal of obtaining at least three reviews
+## Registration and attendance
+
+- The workshop takes place on the last day of ISC 2027, {{ page.workshop_date }}. The room and the exact time slot are announced once ISC publishes the workshop program.
+- Attendance requires an [ISC 2027 registration](https://isc-hpc.com/) that includes workshops. Workshop fees and registration deadlines are set by ISC.
+- At least one author of every accepted paper must register and present the paper at the workshop.
+- Papers are presented as talks of about 15 minutes plus 5 minutes of discussion. The final format depends on the number of accepted papers.
+
+## Submission and publication
+
+This workshop accepts **full papers only**.
+
+**Submission requirements:**
+
+- Papers must be original, unpublished, and not under review elsewhere.
+- Papers must use the two-column, single-spaced LaTeX format with the FGCS templates provided for ISC workshops. Papers that do not conform to this format are returned without review.
+- Submit a PDF through the Linklings portal. Once accepted, the final LaTeX source files are emailed to fgcs@elsevier.com.
+
+**Paper length:**
+
+- Full papers: **7–10 pages** excluding references; up to +2 extra pages after review to address reviewer comments
+- Camera-ready manuscripts must not exceed **18 pages including all figures, tables, and references**
+
+Each submission is assigned multiple reviewers, with the goal of obtaining at least three reviews.
 
 **Publication:**
 
-- Papers must be **submitted** through the [Linklings ISC submission portal](https://ssl.linklings.net/conferences/isc_hpc/).
-- Accepted papers will be published in [Future Generation Computer Systems (Elsevier)](https://www.sciencedirect.com/journal/future-generation-computer-systems) — with worldwide open access for four weeks.
+- Papers must be **submitted** through the [Linklings ISC submission portal]({{ page.submit_url }}).
+- Accepted papers will be published in [Future Generation Computer Systems (Elsevier)](https://www.sciencedirect.com/journal/future-generation-computer-systems). The proceedings are available from the start of ISC 2027, and papers are open access worldwide for four weeks; after that, the publisher’s access conditions apply.
 
 **Templates and guidelines:**
 
 - [FGCS LaTeX templates (zip)](https://isc-hpc.com/wp-content/uploads/2026/08/ISC2027_Workshop-Paper-LaTeX-Templates.zip)
 - [FGCS LaTeX preview (PDF)](https://isc-hpc.com/wp-content/uploads/2026/08/ISC2027_FGCS-LaTeX_Preview.pdf)
 - [Elsevier FGCS instructions for authors (workshop papers)](https://www.sciencedirect.com/journal/future-generation-computer-systems/publish/guide-for-authors)
+- [Elsevier publishing ethics](https://www.elsevier.com/about/policies-and-standards/publishing-ethics)
 
-Authors must also follow Elsevier publishing ethics.
+## Preliminary Agenda (half day)
 
-## Agenda (half day)
+Final timings depend on the ISC 2027 workshop slot assignment and on the number of accepted papers.
 
-Planned session outline (detailed timings will be set after paper acceptance and the ISC slot assignment):
-
-- Opening
-- Keynote (industry speaker, to be confirmed)
-- Technical paper presentations
-- Discussion with paper presenters and audience
-- Closing
+| Time | Item |
+| --- | --- |
+| 09:00 | Opening |
+| 09:15 | Keynote (to be announced) |
+| 10:00 | Technical paper presentations |
+| 11:30 | Discussion with paper presenters and audience |
+| 12:15 | Closing |
 
 ## Organizing committee
 
@@ -107,11 +138,55 @@ Planned session outline (detailed timings will be set after paper acceptance and
 - Sheikh Ghafoor, Tennessee Tech University, USA
 - Miwako Tsuji, RIKEN Center for Computational Science, Japan
 
+## Contact
+
+Questions about the workshop, the program, or the submission process: [{{ page.contact_email }}](mailto:{{ page.contact_email }}). General consortium enquiries: see the [mailing list](https://groups.google.com/g/dynres).
+
+## Calendar
+
+[Add the workshop and the full-paper deadline to your calendar]({{ page.calendar_url | relative_url }}).
+
 ## Previous editions
 
-- [1st workshop](https://sites.google.com/view/eurohpcmalleability) — 5–6 September 2022, Technical University of Munich, Germany
-- [1st hackathon](https://sites.google.com/view/1st-eurohpc-mall-hackathon/) — 23–27 January 2023, Université Grenoble Alpes, France
-- [2nd workshop/hackathon](https://www.bsc.es/education/training/other-training/2nd-workshophackathon-dynamic-resources-hpc-eurohpc-ju-class-2019) — 16–20 October 2023, Barcelona Supercomputing Center, Spain
-- [3rd workshop](https://eventos.uc3m.es/112131/detail/3rd-eurohpc-workshop-on-dynamic-resources-in-hpc.html) — 26–27 August 2024, collocated with Euro-Par 2024, Universidad Carlos III de Madrid, Spain
-- [4th workshop](https://sites.google.com/uji.es/dynreshpc-workshop/home) — 25 August 2025, collocated with Euro-Par 2025
-- [5th workshop](https://dynreshpc2026.sciencesconf.org/) — 11–12 February 2026, Université Grenoble Alpes, France
+### DynResHPC workshops
+
+- 1st workshop — 5–6 September 2022, Technical University of Munich, Germany ([website](https://sites.google.com/view/eurohpcmalleability))
+- 2nd workshop and hackathon — 16–20 October 2023, Barcelona Supercomputing Center, Spain ([website](https://www.bsc.es/education/training/other-training/2nd-workshophackathon-dynamic-resources-hpc-eurohpc-ju-class-2019))
+- 3rd workshop — 26–27 August 2024, collocated with Euro-Par 2024, Universidad Carlos III de Madrid, Spain ([website](https://eventos.uc3m.es/112131/detail/3rd-eurohpc-workshop-on-dynamic-resources-in-hpc.html))
+- 4th workshop — 25 August 2025, collocated with Euro-Par 2025 ([website](https://sites.google.com/uji.es/dynreshpc-workshop/home))
+- 5th workshop — 11–12 February 2026, Université Grenoble Alpes, France ([website](https://dynreshpc2026.sciencesconf.org/))
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "6th Workshop on Dynamic Resources in HPC (DynResHPC27)",
+  "alternateName": "DynResHPC27",
+  "startDate": "2027-06-11T09:00:00+02:00",
+  "endDate": "2027-06-11T12:30:00+02:00",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "description": "Half-day workshop on dynamic resource management, runtime resource adaptive applications, and adaptive scheduling in HPC. Full papers only, published in Future Generation Computer Systems.",
+  "url": "{{ site.url }}{{ page.url }}",
+  "image": "{{ site.url }}/assets/logos/ISC27_Logo_Motto_Date_RGB_Outline.png",
+  "location": {
+    "@type": "Place",
+    "name": "ISC 2027, Hamburg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hamburg",
+      "addressCountry": "DE"
+    }
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "DynResHPC Consortium",
+    "url": "{{ site.url }}/"
+  },
+  "isPartOf": {
+    "@type": "Event",
+    "name": "ISC 2027",
+    "url": "https://isc-hpc.com/"
+  }
+}
+</script>

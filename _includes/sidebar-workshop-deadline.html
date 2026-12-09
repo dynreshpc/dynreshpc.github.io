@@ -1,14 +1,15 @@
 <div class="sidebar-cards">
-  <section class="sidebar-card">
+  <section class="sidebar-card sidebar-card--deadline">
     <h3>Paper submission</h3>
-    <p>Paper deadline: <strong>{{ page.paper_deadline | default: "1 March 2027 (AoE)" }}</strong></p>
-    <p>Time left: <strong class="js-paper-deadline-countdown" data-deadline="{{ page.paper_deadline_iso }}">Calculating…</strong></p>
+    <p>Abstract deadline: <strong>{{ page.abstract_deadline | default: "22 February 2027" }}</strong> (AoE)</p>
+    <p>Full-paper deadline: <strong>{{ page.paper_deadline | default: "1 March 2027" }}</strong> (AoE)</p>
+    <p>Time left: <strong class="js-paper-deadline-countdown" data-deadline="{{ page.paper_deadline_iso | default: '2027-03-02T11:59:59.000Z' }}"><noscript>{{ page.paper_deadline | default: "1 March 2027" }} (AoE)</noscript></strong></p>
     <p><a href="{{ page.submit_url | default: 'https://ssl.linklings.net/conferences/isc_hpc/' }}" target="_blank" rel="noopener noreferrer">Submit a paper</a></p>
   </section>
 
   <div class="workshop-event-banner workshop-event-banner--sidebar">
     <a href="https://isc-hpc.com/" target="_blank" rel="noopener noreferrer">
-      <img src="{{ '/assets/logos/ISC27_Logo_Motto_Date_RGB_Outline.png' | relative_url }}" alt="ISC 2027 — Hamburg, Germany, June 7–11" width="640" height="332">
+      <img src="{{ '/assets/logos/isc27-banner-640.png' | relative_url }}" alt="ISC 2027 — Hamburg, Germany, June 7–11" width="640" height="333">
     </a>
   </div>
 </div>

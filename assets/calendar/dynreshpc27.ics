@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DynResHPC//DynResHPC27//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dynreshpc27-workshop-20270611@dynreshpc.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20270611T070000Z
+DTEND:20270611T103000Z
+SUMMARY:6th Workshop on Dynamic Resources in HPC (DynResHPC27)
+LOCATION:ISC 2027\, Hamburg\, Germany
+DESCRIPTION:Half-day DynResHPC workshop at ISC 2027. Full papers only\, pub
+ lished in FGCS. Time slot provisional pending the ISC 2027 workshop progra
+ m. https://dynreshpc.github.io/workshop/2027/
+URL:https://dynreshpc.github.io/workshop/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DynResHPC27 workshop at ISC 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dynreshpc27-paper-deadline-20270302@dynreshpc.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20270302T115959Z
+SUMMARY:DynResHPC27 full-paper submission deadline (AoE)
+DESCRIPTION:Full papers (7-10 pages) due 1 March 2027 Anywhere on Earth. Su
+ bmit via https://ssl.linklings.net/conferences/isc_hpc/
+URL:https://dynreshpc.github.io/workshop/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DynResHPC27 full-paper deadline
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

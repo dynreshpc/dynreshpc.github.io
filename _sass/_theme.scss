@@ -574,11 +574,69 @@ pre code {
   hr {
     width: 100%;
   }
+  table {
+    margin-bottom: 1.25rem;
+    font-size: 1em;
+    line-height: 2rem;
+    font-feature-settings: 'kern', 'onum', 'liga';
+
+    th,
+    td {
+      border: 1px solid #94a3b8;
+      padding: .12rem .55rem;
+      font-size: 1em;
+      font-weight: inherit;
+      font-feature-settings: 'kern', 'onum', 'liga';
+    }
+
+    thead th {
+      font-size: 1em;
+      font-weight: 700;
+      line-height: 2rem;
+      padding: .12rem .55rem;
+      font-feature-settings: 'kern', 'onum', 'liga';
+    }
+  }
+
+  // Narrower, centred deadlines table.
+  table.dates-table {
+    width: auto;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  u {
+    text-decoration: underline;
+    text-decoration-thickness: .08em;
+    text-underline-offset: .2em;
+  }
   li {
     > p {
       padding: 0;
       margin: 0;
     }
+  }
+
+  // Restore the default browser indentation for plain content lists. Sassline
+  // zeroes the list padding and hangs the markers outside the content box, so
+  // bullets end up flush with the left edge of the text column.
+  ul:not([class]),
+  ol:not([class]) {
+    padding-left: 2.5rem;
+
+    li {
+      margin-left: 0;
+    }
+
+    li ol,
+    li ul {
+      margin-left: 0;
+    }
+  }
+
+  ol:not([class]) > li:before {
+    margin-left: -2.5rem;
   }
   .nav a {
     padding-left: 0;
@@ -894,6 +952,16 @@ pre code {
 
   &--welcome {
     border-left: 4px solid #64748b;
+  }
+
+  &--deadline {
+    border-left: 4px solid $brandOrange;
+
+    h3 {
+      font-size: 1.15rem;
+      letter-spacing: .01em;
+      margin-bottom: .35rem;
+    }
   }
 
   &__title {

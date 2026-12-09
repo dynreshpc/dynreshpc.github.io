@@ -1,7 +1,7 @@
 <script type="text/javascript">
 (() => {
   const registerServiceWorker = () => {
-    if (!navigator.serviceWorker) {
+    if (!navigator.serviceWorker || window.location.protocol === "file:") {
       return;
     }
 

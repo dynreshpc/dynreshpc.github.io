@@ -1,3 +1,13 @@
+- year: 2027
+  events:
+    - title: "ISC27: 6th Workshop on Dynamic Resources in HPC (DynResHPC27)"
+      date: "June 11th, 2027"
+      date_iso: "2027-06-11"
+      location: "Hamburg"
+      description: "Half-day workshop; full papers only, published in FGCS. Abstracts due 22 February 2027, full papers due 1 March 2027 (AoE)."
+      link: "/workshop/2027/"
+      id: "2027-isc-workshop"
+
 - year: 2026
   events:
     - title: "SC26 BoF - The future of dynamic resource utilization in HPC: Chances & Challenges"
@@ -8,7 +18,7 @@
       link: "https://sc26.conference-program.com/presentation/?id=bof104&sess=sess427"
       id: "2026-sc-bof"
     - title: "Independent Event: 5th Workshop on Dynamic Resources in HPC and monthly consortium meeting"
-      date: "February 11th, 2026"
+      date: "February 11th-12th, 2026"
       date_iso: "2026-02-11"
       location: "Université Grenoble Alpes"
       description: ""

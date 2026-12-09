@@ -21,6 +21,8 @@ exclude:
 - Gemfile.lock
 - alembic-jekyll-theme.gemspec
 - .jekyll-cache
+- build
+- run_generate_html.sh
 
 # 2. Installed Gems
 plugins:
@@ -123,6 +125,8 @@ favicons: # Favicons are also used in the manifest file. Syntax is 'size: path'
 navigation_header:
 - title: DynResHPC
   url: /
+- title: Workshop 2027
+  url: /workshop/2027/
 - title: News
   url: /news/
 - title: Tutorials
