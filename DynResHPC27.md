@@ -17,8 +17,9 @@ notification_date: "2 April 2027"
 camera_ready_date: "23 April 2027"
 submit_url: "https://ssl.linklings.net/conferences/isc_hpc/"
 calendar_url: "/assets/calendar/dynreshpc27.ics"
-contact_name: "Iker Martín-Álvarez, Universitat Jaume I, Spain"
-contact_email: ""
+contact_name: "Iker Martín-Álvarez"
+contact_affiliation: "Universitat Jaume I, Spain"
+contact_email: "martini@uji.es"
 ---
 
 ## About
@@ -123,6 +124,7 @@ Total: 3 hours 30 minutes, including the coffee break.
 
 - Dr. Antonio J. Peña, Barcelona Supercomputing Center, Spain
 - Prof. Jesús Carretero, Universidad Carlos III de Madrid, Spain
+- Dr. Sergio Iserte, Barcelona Supercomputing Center, Spain
 
 ### Publicity and web chair
 
@@ -145,7 +147,7 @@ Total: 3 hours 30 minutes, including the coffee break.
 
 ## Contact
 
-Questions about the workshop, the program, or the submission process: {% if page.contact_email %}[{{ page.contact_name }}](mailto:{{ page.contact_email }}){% else %}{{ page.contact_name }}{% endif %}. General consortium enquiries: see the [mailing list](https://groups.google.com/g/dynres).
+Questions about the workshop, the program, or the submission process: {% if page.contact_email %}[{{ page.contact_name }}](mailto:{{ page.contact_email }}){% else %}{{ page.contact_name }}{% endif %}{% if page.contact_affiliation %}, {{ page.contact_affiliation }}{% endif %}. General consortium enquiries: see the [mailing list](https://groups.google.com/g/dynres).
 
 ## Calendar
 
