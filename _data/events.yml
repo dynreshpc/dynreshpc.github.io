@@ -5,7 +5,7 @@
       date_iso: "2027-06-11"
       location: "Hamburg"
       description: "Half-day workshop; full papers only, published in FGCS. Abstracts due 22 February 2027, full papers due 1 March 2027 (AoE)."
-      link: "/workshop/2027/"
+      link: "/workshops/dynreshpc2027/"
       id: "2027-isc-workshop"
 
 - year: 2026

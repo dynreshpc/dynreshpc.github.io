@@ -1,8 +1,10 @@
 ---
 title: "DynResHPC27 — 6th Workshop on Dynamic Resources in HPC"
 description: "Half-day DynResHPC workshop at ISC 2027 on 11 June 2027 in Hamburg. Full papers only, due 1 March 2027 (AoE), proceedings in FGCS."
-permalink: /workshop/2027/
+permalink: /workshops/dynreshpc2027/
 redirect_from:
+  - /workshop/2027/
+  - /workshop/2027
   - /DynResHPC27/
   - /DynResHPC27
 aside: true
