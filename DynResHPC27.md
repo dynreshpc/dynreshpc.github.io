@@ -17,7 +17,8 @@ notification_date: "2 April 2027"
 camera_ready_date: "23 April 2027"
 submit_url: "https://ssl.linklings.net/conferences/isc_hpc/"
 calendar_url: "/assets/calendar/dynreshpc27.ics"
-contact_email: "sergio.iserte@bsc.es"
+contact_name: "Iker Martín-Álvarez, Universitat Jaume I, Spain"
+contact_email: ""
 ---
 
 ## About
@@ -95,15 +96,20 @@ Each submission is assigned multiple reviewers, with the goal of obtaining at le
 
 ## Preliminary Agenda (half day)
 
-Final timings depend on the ISC 2027 workshop slot assignment and on the number of accepted papers.
+Durations are estimates. The start time depends on the ISC 2027 workshop slot
+(morning or afternoon) and will be announced once ISC publishes the workshop
+program.
 
-| Time | Item |
+| Duration | Item |
 | --- | --- |
-| 09:00 | Opening |
-| 09:15 | Keynote (to be announced) |
-| 10:00 | Technical paper presentations |
-| 11:30 | Discussion with paper presenters and audience |
-| 12:15 | Closing |
+| 15 min | Opening |
+| 45 min | Keynote (to be announced) |
+| 1 hour 15 min | Technical paper presentations |
+| 30 min | Coffee break |
+| 30 min | Discussion with paper presenters and audience |
+| 15 min | Closing |
+
+Total: 3 hours 30 minutes, including the coffee break.
 
 ## Organizing committee
 
@@ -117,7 +123,6 @@ Final timings depend on the ISC 2027 workshop slot assignment and on the number 
 
 - Dr. Antonio J. Peña, Barcelona Supercomputing Center, Spain
 - Prof. Jesús Carretero, Universidad Carlos III de Madrid, Spain
-- Dr. Sergio Iserte, Barcelona Supercomputing Center, Spain
 
 ### Publicity and web chair
 
@@ -140,7 +145,7 @@ Final timings depend on the ISC 2027 workshop slot assignment and on the number 
 
 ## Contact
 
-Questions about the workshop, the program, or the submission process: [{{ page.contact_email }}](mailto:{{ page.contact_email }}). General consortium enquiries: see the [mailing list](https://groups.google.com/g/dynres).
+Questions about the workshop, the program, or the submission process: {% if page.contact_email %}[{{ page.contact_name }}](mailto:{{ page.contact_email }}){% else %}{{ page.contact_name }}{% endif %}. General consortium enquiries: see the [mailing list](https://groups.google.com/g/dynres).
 
 ## Calendar
 
@@ -162,8 +167,7 @@ Questions about the workshop, the program, or the submission process: [{{ page.c
   "@type": "Event",
   "name": "6th Workshop on Dynamic Resources in HPC (DynResHPC27)",
   "alternateName": "DynResHPC27",
-  "startDate": "2027-06-11T09:00:00+02:00",
-  "endDate": "2027-06-11T12:30:00+02:00",
+  "startDate": "2027-06-11",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "eventStatus": "https://schema.org/EventScheduled",
   "description": "Half-day workshop on dynamic resource management, runtime resource adaptive applications, and adaptive scheduling in HPC. Full papers only, published in Future Generation Computer Systems.",

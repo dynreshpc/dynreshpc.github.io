@@ -6,13 +6,13 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:dynreshpc27-workshop-20270611@dynreshpc.github.io
 DTSTAMP:20261209T000000Z
-DTSTART:20270611T070000Z
-DTEND:20270611T103000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
 SUMMARY:6th Workshop on Dynamic Resources in HPC (DynResHPC27)
 LOCATION:ISC 2027\, Hamburg\, Germany
 DESCRIPTION:Half-day DynResHPC workshop at ISC 2027. Full papers only\, pub
- lished in FGCS. Time slot provisional pending the ISC 2027 workshop progra
- m. https://dynreshpc.github.io/workshop/2027/
+ lished in FGCS. Agenda and start time will be announced once ISC publishes
+  the workshop program. https://dynreshpc.github.io/workshop/2027/
 URL:https://dynreshpc.github.io/workshop/2027/
 BEGIN:VALARM
 ACTION:DISPLAY
