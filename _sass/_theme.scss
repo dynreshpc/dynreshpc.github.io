@@ -922,3 +922,23 @@ pre code {
 .aside.typeset .sidebar-card p:last-child {
   margin-bottom: 0;
 }
+
+.workshop-event-banner {
+  margin: 0;
+  line-height: 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  &--sidebar {
+    margin-top: .25rem;
+  }
+}
+
+.aside.typeset .workshop-event-banner a {
+  background-image: none;
+  text-shadow: none;
+}
