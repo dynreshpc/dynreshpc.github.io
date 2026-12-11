@@ -71,7 +71,7 @@ This workshop accepts **full papers only**.
 
 - Papers must be original, unpublished, and not under review elsewhere.
 - Papers must use the two-column, single-spaced LaTeX format with the FGCS templates provided for ISC workshops. Papers that do not conform to this format are returned without review.
-- Submit a PDF through the Linklings portal. Once accepted, the final LaTeX source files are emailed to fgcs@elsevier.com.
+- Submit a PDF through the Linklings portal. Once a paper has been accepted, the authors will automatically receive access to Linklings, where they can submit their camera-ready papers, including the source files.
 
 **Paper length:**
 
